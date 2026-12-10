@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./app/rtk.query.implementation.ui-e2e"
+    },
+    {
+      "path": "./app/rtk.query.implementation.ui"
+    }
+  ],
+  "compilerOptions": {}
+}
